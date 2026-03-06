@@ -1,4 +1,4 @@
-ONLINE MARKET UPDATES
+#ONLINE MARKET UPDATES
 
 PROJECT OVERVIEW
 The Online Market Updates system is a centralized platform that aggregates information from all participating market shops across different sectors. Buyers can discover products, compare prices, locate sellers, and confirm availability — all without a physical visit.
